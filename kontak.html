@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak - Java Jamu</title>
+    <link rel="stylesheet" href="css/utama.css">
+    <link rel="stylesheet" href="css/kontak.css">
+</head>
+<body>
+<nav class="navbar">
+    <strong class="logo">Java Jamu</strong>
+    <div class="menu">
+        <a href="index.html">Beranda</a>
+        <a href="produk.html">Produk</a>
+        <a href="tentang.html">Tentang Kami</a>
+        <a href="kontak.html">Kontak</a>
+    </div>
+</nav>
+<main class="kontak">
+    <p class="section-label">HUBUNGI KAMI</p>
+    <h1>Temukan Kami</h1>
+    <p class="kontak-intro">
+        Punya pertanyaan atau ingin menikmati Java Jamu?
+        Hubungi kami melalui informasi di bawah ini.
+    </p>
+    <section class="info-kontak">
+    <div class="kontak-item">
+        <article class="kontak-card">
+            <h2>Alamat Kami</h2>
+            <p> ↓ </p>
+            <p> ↓ </p>
+            <p>Jl. Dhuhayu Residence</p>
+        </article>
+        <a href="https://maps.app.goo.gl/feCYRh14VQYPSv8p9" class="btn">Lihat Lokasi</a>
+    </div>
+    <div class="kontak-item">
+        <article class="kontak-card">
+            <h2>Sosial Media Kami</h2>
+            <p> ↓ </p>
+            <p>WhatsApp</p>
+            <p>Instagram</p>
+        </article>
+        <button class="btn" onclick="bukaSosmed()">
+    Link Sosial Media Kami
+</button>
+    </div>
+        <article class="kontak-card jam-buka">
+            <h2>Jam Buka</h2>
+            <p>Senin - Kamis: 09.00 - 21.00 WIB</p>
+            <p>Jum'at: Libur</p>
+            <p>Sabtu & Minggu: 10.00 - 20.00 WIB</p>
+            <br>
+            <br>
+            <h2>Informasi Hari Ini</h2>
+            <p id="informasihariini"></p>
+        </article>
+    </section>
+    <div id="modalSosmed" class="modal-sosmed">
+    <div class="isi-modal-sosmed">
+        <button class="tutup-sosmed" onclick="tutupSosmed()">×</button>
+        <h2>Sosial Media Kami</h2>
+        <p>Pilih platform untuk mengunjungi kami.</p>
+        <a href="https://wa.me/6283139501874" target="_blank">
+            WhatsApp
+        </a>
+        <a href="https://www.instagram.com/javajamu.official" target="_blank">
+            Instagram
+        </a>
+    </div>
+</div>
+</main>
+<footer class="footer">
+    <h2>Java Jamu</h2>
+    <p>SEDUH • NIKMATI • CERITAKAN</p>
+    <p>© 2025 Java Jamu. Semua hak dilindungi.</p>
+</footer>
+<script src="js/informasi.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Produk - Java Jamu</title>
+    <link rel="stylesheet" href="css/utama.css">
+    <link rel="stylesheet" href="css/produk.css">
+  </head>
+  <body>
+    <nav class="navbar">
+      <strong class="logo">Java Jamu</strong>
+      <div class="menu">
+        <a href="index.html">Beranda</a>
+        <a href="produk.html">Produk</a>
+        <a href="tentang.html">Tentang</a>
+        <a href="kontak.html">Kontak</a>
+      </div>
+    </nav>
+    <main class="halaman-produk">
+      <p class="section-label">RASA DALAM CERITA</p>
+      <h1>Produk Java Jamu</h1>
+      <p class="section-text">
+        Beragam pilihan jamu untuk menemani setiap cerita.
+      </p>
+      <section class="daftar-produk">
+        <article class="kartu">
+          <img src="gambar/Kunyit-asam.jpg" alt="Kunyit Asam" />
+          <h2>Kunyit Asam</h2>
+          <p>Segar dengan perpaduan rasa asam dan manis.</p>
+          <p class="harga">Rp8.000</p>
+          <button class="btn" onclick="bukaPesanan('Kunyit Asam', 8000)">
+            Pesan
+          </button>
+        </article>
+        <article class="kartu">
+          <img src="gambar/Beras-kencur.jpg" alt="Beras Kencur" />
+          <h2>Beras Kencur</h2>
+          <p>Manis dan lembut dengan aroma kencur yang khas.</p>
+          <p class="harga">Rp8.000</p>
+          <button class="btn" onclick="bukaPesanan('Beras Kencur', 8000)">
+            Pesan
+          </button>
+        </article>
+        <article class="kartu">
+          <img src="gambar/Temulawak.jpg" alt="Temulawak" />
+          <h2>Temulawak</h2>
+          <p>Rasa khas temulawak dengan sentuhan rempah.</p>
+          <p class="harga">Rp8.000</p>
+          <button class="btn" onclick="bukaPesanan('Temulawak', 8000)">
+            Pesan
+          </button>
+        </article>
+      </section>
+    </main>
+    <footer class="footer">
+      <h2>Java Jamu</h2>
+      <p>SEDUH • NIKMATI • CERITAKAN</p>
+      <p>© 2025 Java Jamu. Semua hak dilindungi.</p>
+    </footer>
+    <div id="pesanan" class="modal">
+      <div class="modal-box">
+        <button class="tutup" onclick="tutupPesanan()">×</button>
+        <h2 id="namaProduk"></h2>
+        <p id="hargaProduk"></p>
+        <p>Pilih Jumlah</p>
+        <input type="number" id="jumlah" min="1" value="" />
+        <p class="judul-tambahan">Pilih Tambahan</p>
+        <div class="pilihan-tambahan">
+          <label>
+            <input type="checkbox" id="madu" />
+            Madu
+          </label>
+          <label>
+            <input type="checkbox" id="perasanjeruknipis" />
+            Perasan Jeruk Nipis
+          </label>
+          <label>
+            <input type="checkbox" id="daunmint" />
+            Daun Mint
+          </label>
+        </div>
+        <button
+          id="tombolMenuLain" class="btn" onclick="tampilkanMenuLain(namaProdukSekarang)">
+            + Pilih Menu Lain
+        </button>
+        <div id="menuLainnya" class="menu-lainnya"></div>
+        <button class="btn" onclick="konfirmasiPesanan()">
+          Konfirmasi Pesanan
+        </button>
+        <p id="hasilPesanan"></p>
+      </div>
+    </div>
+    <div id="struk" class="modal">
+      <div class="modal-box struk-box">
+        <button class="tutup" onclick="tutupStruk()">×</button>
+        <h2>Struk Pesanan</h2>
+        <p id="isiStruk" class="isi-struk"></p>
+        <button class="btn" onclick="kirimWhatsApp()">Kirim ke Penjual</button>
+      </div>
+    </div>
+    <script src="js/script.js"></script>
+  </body>
+</html>

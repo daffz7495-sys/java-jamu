@@ -1,0 +1,369 @@
+.halaman-produk {
+    animation: pageMuncul 0.8s ease;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+@keyframes pageMuncul {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.halaman-produk h1 {
+    font-size: 45px;
+    color: #315c3a;
+    margin: 15px 0;
+}
+
+.daftar-produk {
+    animation: pageMuncul 0.8s ease;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 50px;
+    flex-wrap: wrap;
+}
+
+.kartu {
+    width: 260px;
+    padding: 25px;
+    background-color: rgba(255, 255, 255, 0.50);
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.kartu .btn {
+    margin-top: auto;
+}
+
+.kartu:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.16);
+}
+
+.kartu h2 {
+    color: #315c3a;
+    margin-bottom: 15px;
+}
+
+.kartu p {
+    line-height: 1.6;
+}
+
+.harga {
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+.kartu img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    transition: transform 0.3s ease;
+}
+
+.kartu:hover img {
+    transform: scale(1.03);
+}
+
+/* MODAL PESAN */
+
+body.modal-terbuka {
+    overflow: hidden;
+}
+
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-box {
+    position: relative;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    overflow-y: auto;
+    max-height: 90vh;
+    box-sizing: border-box;
+    animation: modalMuncul 0.3s ease;
+}
+
+@keyframes modalMuncul {
+    from {
+        opacity: 0;
+        transform: scale(0.92);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+#jumlah {
+    width: 100px;
+    padding: 10px;
+    margin: 10px 0 15px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 16px;
+}
+
+.struk-box {
+    width: 90%;
+    max-width: 300px;
+    padding: 25px;
+    font-family: monospace;
+}
+
+.struk-box h2 {
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+}
+
+.isi-struk {
+    margin-top: 15px;
+    padding: 15px 0;
+    border-top: 1px dashed #999;
+    border-bottom: 1px dashed #999;
+    line-height: 1.8;
+    text-align: left;
+}
+
+.struk-box .btn {
+    width: 100%;
+    margin-top: 20px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.struk-box .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.struk-header {
+    text-align: center;
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 1px dashed #999;
+}
+
+.struk-header h3 {
+    margin: 0;
+    font-size: 22px;
+    letter-spacing: 3px;
+    color: #315c3a;
+}
+
+.struk-header p {
+    margin: 5px 0 0;
+    font-size: 12px;
+    color: #666;
+}
+
+.struk-info {
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.struk-info p {
+    margin: 3px 0;
+}
+
+.garis-struk {
+    border-top: 1px dashed #999;
+    margin: 12px 0;
+}
+
+.produk-struk {
+    margin-bottom: 16px;
+}
+
+.nama-produk-struk {
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #315c3a;
+}
+
+.tambahan-struk {
+    display: flex;
+    justify-content: space-between;
+    padding-left: 10px;
+    font-size: 12px;
+}
+
+.struk-footer {
+    text-align: center;
+    font-size: 12px;
+}
+
+.baris-struk {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.tanggal-pesanan {
+    margin-bottom: 15px;
+    font-size: 12px;
+    text-align: center;
+}
+
+.nomor-pesanan {
+    margin-bottom: 15px;
+    font-size: 13px;
+    text-align: center;
+}
+
+.total-struk {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+    padding: 12px 0;
+    border-top: 2px solid #315c3a;
+    border-bottom: 2px solid #315c3a;
+    font-weight: bold;
+    font-size: 17px;
+}
+
+.harga-produk-struk {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    font-size: 13px;
+}
+
+.judul-tambahan {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.pilihan-tambahan {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.pilihan-tambahan label {
+    padding: 8px 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.pilihan-tambahan label:hover {
+    background-color: #f0f7f1;
+}
+
+.pilihan-tambahan input {
+    margin-right: 8px;
+}
+
+#tombolMenuLain {
+    margin-top: 5px;
+    margin-bottom: 10px;
+    transition: transform 0.2s ease;
+}
+
+#tombolMenuLain:hover {
+    transform: translateY(-2px);
+}
+
+#tombolMenuLain + .menu-lainnya + .btn {
+    margin-top: 10px;
+
+}
+
+.menu-lainnya {
+    display: none;
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px solid #ccc;
+    text-align: left;
+}
+
+.menu-lainnya h3 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.menu-tambahan {
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+.menu-tambahan h4 {
+    margin-top: 0;
+}
+
+.menu-tambahan p {
+    margin-bottom: 5px;
+}
+
+.menu-tambahan label {
+    display: block;
+    margin: 6px 0;
+}
+
+.menu-tambahan input[type="number"]:focus {
+    width: 80px;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 15px;
+    outline: none;
+    border-color: #6fa77b;
+    box-shadow: 0 0 0 3px rgba(111, 167, 123, 0.15);
+}
+
+.tutup {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    border: none;
+    background: none;
+    font-size: 28px;
+    cursor: pointer;
+    z-index: 10;
+}
+@media (max-width: 768px) {
+    .daftar-produk {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .kartu {
+        width: 90%;
+        max-width: 300px;
+    }
+}

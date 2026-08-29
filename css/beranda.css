@@ -1,0 +1,96 @@
+.hero {
+    animation: muncul 1s ease 0.3s both;
+    text-align: center;
+    padding: 110px 20px 100px;
+}
+
+@keyframes muncul {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-label {
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    color: #315c3a;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 64px;
+    color: #315c3a;
+    margin: 0 0 20px;
+    transition: transform 0.3s ease;
+}
+
+.hero h1:hover {
+    transform: translateY(-4px);
+}
+
+.hero .btn {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hero .btn:hover {
+    transform: translateY(-4px);
+}
+
+.hero-text {
+    max-width: 500px;
+    margin: 0 auto 30px;
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.cerita {
+    animation: ceritaMuncul 1s ease 0.8s both;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+@keyframes ceritaMuncul {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.cerita h2 {
+    font-size: 36px;
+    color: #315c3a;
+    margin: 15px 0;
+    transition: transform 0.3s ease;
+}
+
+.cerita h2:hover {
+    transform: translateY(-3px);
+}
+
+.cerita p {
+    max-width: 600px;
+    margin: 0 auto 25px;
+    line-height: 1.6;
+}
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero {
+        padding: 70px 20px;
+    }
+}

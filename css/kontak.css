@@ -1,0 +1,181 @@
+.kontak {
+    animation: pageMuncul 0.8s ease;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.kontak h1 {
+    font-size: 45px;
+    color: #315c3a;
+    margin: 15px 0 20px;
+}
+
+.kontak-intro {
+    animation: pageMuncul 0.8s ease;
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.7;
+}
+
+.info-kontak {
+    display: grid;
+    grid-template-columns: 300px 300px;
+    gap: 25px;
+    justify-content: center;
+    margin: 50px 0;
+}
+
+.kontak-item {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 18px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.kontak-item .btn {
+    margin-top: 18px;
+}
+
+.kontak-item .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.info-kontak .jam-buka {
+    grid-column: 1 / -1;
+    width: 500px;
+    justify-self: center;
+    box-sizing: border-box;
+    padding: 25px;
+}
+
+.kontak-card {
+    animation: pageMuncul 0.8s ease;
+    width: 300px;
+    padding: 25px;
+    background-color: rgba(255, 255, 255, 0.50);
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.kontak-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.16);
+}
+
+.kontak-card h2 {
+    color: #315c3a;
+    margin-bottom: 15px;
+}
+
+.kontak-card p {
+    line-height: 1.6;
+}
+
+/* MODAL SOSIAL MEDIA */
+
+.modal-sosmed {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.35);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-sosmed.aktif {
+    display: flex;
+}
+
+.isi-modal-sosmed {
+    position: relative;
+    width: 300px;
+    padding: 30px;
+    background-color: white;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    animation: modalSosmedMuncul 0.3s ease;
+}
+
+.isi-modal-sosmed a {
+    display: block;
+    margin-top: 12px;
+    padding: 10px;
+    text-decoration: none;
+    border-radius: 10px;
+    background-color: #315c3a;
+    color: white;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.isi-modal-sosmed a:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.15);
+}
+
+@keyframes modalSosmedMuncul {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.tutup-sosmed {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    border: none;
+    background: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+@keyframes modalSosmedTutup {
+    from {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+    to {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+}
+
+.modal-sosmed.menutup .isi-modal-sosmed {
+    animation: modalSosmedTutup 0.3s ease;
+}
+
+@media (max-width: 768px) {
+    .info-kontak {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .kontak-card {
+        width: 90%;
+        max-width: 300px;
+        margin: 0 auto;
+        box-sizing: border-box;
+    }
+
+    .info-kontak .jam-buka {
+        grid-column: auto;
+        width: 90%;
+        max-width: 500px;
+    }
+
+    .kontak-item {
+        width: 100%;
+    }
+}

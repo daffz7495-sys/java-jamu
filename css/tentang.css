@@ -1,0 +1,72 @@
+.tentang {
+    animation: pageMuncul 0.8s ease;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.tentang h1 {
+    font-size: 45px;
+    color: #315c3a;
+    margin: 15px 0 20px;
+}
+
+.tentang-intro {
+    max-width: 650px;
+    margin: 0 auto;
+    line-height: 1.7;
+    font-size: 18px;
+}
+
+.cerita-kami {
+    animation: pageMuncul 0.8s ease;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 60px;
+    flex-wrap: wrap;
+}
+
+.cerita-kami article {
+    width: 260px;
+    padding: 25px;
+    background-color: rgba(255, 255, 255, 0.50);
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cerita-kami article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.16);
+}
+
+.cerita-kami article:nth-child(1) {
+    animation: kartuMuncul 0.6s ease 0.2s both;
+}
+
+.cerita-kami article:nth-child(2) {
+    animation: kartuMuncul 0.6s ease 0.4s both;
+}
+
+.cerita-kami article:nth-child(3) {
+    animation: kartuMuncul 0.6s ease 0.6s both;
+}
+
+@keyframes kartuMuncul {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.cerita-kami h2 {
+    color: #315c3a;
+    margin-bottom: 15px;
+}
+
+.cerita-kami p {
+    line-height: 1.6;
+}
